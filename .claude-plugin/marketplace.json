@@ -1,0 +1,16 @@
+{
+  "name": "dropshipping-skills",
+  "description": "Dropshipping stores, from product research and supplier vetting to landed cost, break-even ROAS, delivery times, returns and chargebacks. 18 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-skills",
+      "source": "./",
+      "description": "Dropshipping stores, from product research and supplier vetting to landed cost, break-even ROAS, delivery times, returns and chargebacks. 18 skills.",
+      "category": "productivity"
+    }
+  ]
+}

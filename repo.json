@@ -1,0 +1,85 @@
+{
+  "name": "dropshipping-skills",
+  "title": "Dropshipping Skills",
+  "headline": "dropshipping stores, from product research and supplier vetting to landed cost, break-even ROAS, delivery times, returns and chargebacks",
+  "description": "Dropshipping agent skills: suppliers, product research, ROAS, shipping",
+  "intro": "Dropshipping Skills is a free, open-source collection of 18 agent skills for running a dropshipping store: product research, supplier vetting, landed cost and break-even ROAS, pricing, honest shipping times, customer service replies, returns, late orders and chargebacks. Each skill is a SKILL.md file that teaches an AI agent the order of work, the traps and the checks for one dropshipping task, using your own numbers instead of guesses. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For new and small dropshipping store owners, and for anyone who wants an agent to check their numbers and their promises before customers do. You get skills that score a product on evidence, vet suppliers with a real sample, build a landed cost and a break-even ROAS, set a price with honest discounts, promise delivery times the data supports, run a daily order routine, and handle late parcels, returns and chargebacks. The skills never place orders, send messages, issue refunds or change ad budgets without your approval.",
+  "notice": "These skills are for education and planning. They are not legal, tax or financial advice, and no method makes a store profitable. Product safety, consumer, import and tax rules differ by country and change; check official sources and talk to a qualified professional before selling. Ad tests can lose the whole budget.",
+  "accent": "#1f4d3a",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "dropshipping",
+    "ecommerce",
+    "e-commerce",
+    "online-store",
+    "product-research",
+    "supplier-management",
+    "shipping",
+    "customer-service",
+    "pricing",
+    "profit-margin",
+    "roas",
+    "chargebacks",
+    "returns-policy",
+    "order-fulfillment",
+    "small-business"
+  ],
+  "tryFirst": [
+    {
+      "problem": "I found a product online. Is it worth testing or is it saturated?",
+      "skill": "product-research-scorecard"
+    },
+    {
+      "problem": "Is this supplier legit, and how do I know they will ship on time?",
+      "skill": "supplier-vetting-checklist"
+    },
+    {
+      "problem": "My ads show a ROAS of 2. Am I making money or losing it?",
+      "skill": "break-even-roas-calculator"
+    },
+    {
+      "problem": "What delivery time should I put on my product page?",
+      "skill": "shipping-time-estimate"
+    },
+    {
+      "problem": "Tracking says delivered but the customer says they never got it.",
+      "skill": "late-order-handling"
+    },
+    {
+      "problem": "I got a chargeback. Should I fight it or accept it?",
+      "skill": "chargeback-response"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is dropshipping legal?",
+      "a": "Dropshipping as a business model is legal in many countries, but the store is usually treated as the seller, so it is responsible for product safety, honest advertising, consumer rights, tax and import rules in every market it sells to. Those rules differ by country, so check the official authorities and a local professional before you sell; the product-compliance-check and store-launch-checklist skills walk through the questions."
+    },
+    {
+      "q": "How do I calculate break-even ROAS for dropshipping?",
+      "a": "Break-even ROAS is net revenue per order divided by contribution before ads, where contribution is net revenue minus the full landed cost (product, shipping, fees and an allowance for refunds and chargebacks). For example, with a hypothetical 29.99 sale and 13.10 landed cost, contribution is 16.89 and break-even ROAS is 29.99 / 16.89 = 1.78."
+    },
+    {
+      "q": "How do I find a winning dropshipping product?",
+      "a": "No method can promise a winner. Score each idea on evidence you collect (demand over time, competition, margin after ads, shipping fit, return risk and legal limits), then run a small test with a loss cap you can afford and stop rules written before you spend."
+    },
+    {
+      "q": "How do I find a reliable dropshipping supplier?",
+      "a": "Shortlist two to four suppliers for the same product, read their recent negative reviews, test how they answer specific questions, and order a sample with the same shipping method your customers will get. Keep a second supplier that has also passed a sample."
+    },
+    {
+      "q": "How long should dropshipping delivery take?",
+      "a": "There is no single answer; it depends on the supplier's processing time, the shipping method and the destination. Measure your own delivered orders and show a range that about 9 out of 10 orders meet (the 90th percentile), not the supplier's fastest case."
+    },
+    {
+      "q": "Do dropshippers have to accept returns?",
+      "a": "In many countries online buyers have legal rights to cancel or to a remedy for faulty goods, and a store policy cannot remove them. The rules differ by country, so check the consumer authority's guidance for every market you sell to and cost your policy before publishing it."
+    }
+  ]
+}
